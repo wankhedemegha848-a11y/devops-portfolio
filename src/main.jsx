@@ -334,8 +334,6 @@ function App() {
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <App />
-  </React.StrictMode>,
+  </React.StrictMode>
 );
 ```[cite: 10]
-
-Once committed, go back to Jenkins and click **Build Now** to run your pipeline successfully.
